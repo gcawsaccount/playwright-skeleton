@@ -1,0 +1,11 @@
+{
+  "lockedOut": {
+    "username": "locked_out_user",
+    "password": "secret_sauce"
+  },
+  "invalid": {
+    "username": "no_such_user",
+    "password": "wrong_password"
+  },
+  "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light"]
+}
